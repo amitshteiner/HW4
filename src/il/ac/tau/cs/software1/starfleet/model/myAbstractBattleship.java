@@ -1,0 +1,34 @@
+package il.ac.tau.cs.software1.starfleet.model;
+
+import java.util.List;
+import java.util.Set;
+
+public abstract class myAbstractBattleship extends myAbstractSpaceship{
+    private List<Weapon> weapons;
+    public myAbstractBattleship(String name,int CommissionYear,float MaximalSpeed, Set<? extends CrewMember> CrewMembers,List<Weapon> weapons){
+        super(name,CommissionYear,MaximalSpeed,CrewMembers);
+        this.weapons = weapons;
+        
+
+    }
+    public List<Weapon> getWeapon(){return weapons;}
+
+    @Override
+    public int getFirePower(){
+        int sum = super.getFirePower();
+        for (Weapon weapon: weapons){
+            sum = sum + weapon.getFirePower();
+        }
+        return sum;
+    }
+    protected int getWeaponsCost(){
+        int sum = 0;
+        for(Weapon weapon: weapons){
+            sum = sum + weapon.getAnnualMaintenanceCost();
+        }
+        return sum;
+
+    }
+
+
+}
