@@ -16,7 +16,7 @@ public class Fighter extends myAbstractBattleship{
 
 
 	// You may change the type of the parameter crewMembers to Set<? extends CrewMember>
-	public Fighter(String name, int commissionYear, float maximalSpeed, Set<CrewMember> crewMembers, List<Weapon> weapons) {
+	public Fighter(String name, int commissionYear, float maximalSpeed, Set<? extends CrewMember> crewMembers, List<Weapon> weapons) {
 		// TODO (Question 2): implement
 		super(name, commissionYear, maximalSpeed, crewMembers, weapons);
 	}

@@ -33,4 +33,11 @@ public class Bomber extends myAbstractBattleship{
 		// TODO (Question 2): implement
 		return numberOfTechnicians;
 	}
+	@Override
+    public String toString() {
+        return super.toString() + System.lineSeparator() +
+           "\tNumberOfTechnicians=" + getNumberOfTechnicians();
+           
+}
+
 }

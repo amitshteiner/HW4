@@ -29,6 +29,12 @@ public abstract class myAbstractBattleship extends myAbstractSpaceship{
         return sum;
 
     }
+    @Override
+    public String toString() {
+        return super.toString() + System.lineSeparator() +
+           "\tWeaponArray=" + getWeapon();
+           
+}
 
 
 }
